@@ -1,0 +1,24 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Environment
+venv/
+env/
+*.env
+.env
+
+# Django
+db.sqlite3
+/media/
+staticfiles/
+*.log
+
+# IDEs
+.vscode/
+.idea/
+
+# Python packaging
+*.egg-info/
+dist/
+build/
